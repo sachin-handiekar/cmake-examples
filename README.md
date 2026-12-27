@@ -23,3 +23,7 @@ Each folder has the whole project as it is at the end of that part, so you can s
 - An internet connection the first time, from Part 3 on, because CMake downloads libraries
 
 Each part's README has the commands.
+
+## Licence
+
+You can use this code under the [MIT licence](LICENSE).
